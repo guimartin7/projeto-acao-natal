@@ -1,0 +1,65 @@
+NATAL MÁGICO · PÁGINA DE VENDAS
+===============================
+
+O que tem nesta pasta
+---------------------
+index.html     A página inteira (feita primeiro para celular, funciona no computador também)
+img/           Imagens do kit, figurinhas, capa e ícone
+video/         Vídeo do anúncio e a imagem de capa dele
+
+
+1. ANTES DE SUBIR: COLOQUE OS SEUS LINKS
+----------------------------------------
+Abra o index.html em um editor de texto (Bloco de Notas, TextEdit ou VS Code).
+Procure o bloco "CONFIGURAÇÃO", perto do fim do arquivo, e preencha:
+
+  checkout:  o link do checkout da Hotmart do Natal Mágico
+             (ex.: "https://pay.hotmart.com/XXXXXXXX")
+  combo:     o link do checkout do combo Natal + Kit de Janeiro (R$ 19,80).
+             Se não criar o combo, deixe "" (vazio).
+  pixel:     o ID do seu Pixel do Meta (só os números). Opcional.
+  carrinho:  true  = mostra o carrinho com o Kit de Janeiro antes do pagamento
+             false = os botões levam direto para a Hotmart
+  empresa:   seu nome ou empresa, CNPJ e e-mail de contato (aparece no rodapé). Opcional.
+
+Mantenha as aspas. Salve o arquivo.
+
+
+2. COMO SUBIR O SITE (opções gratuitas)
+---------------------------------------
+Opção A · Netlify Drop (a mais fácil, uns 2 minutos)
+  1. Entre em app.netlify.com/drop
+  2. Arraste a pasta "natal-magico" inteira para a página
+  3. Pronto: ele gera um link do tipo nome-aleatorio.netlify.app
+  4. Crie uma conta grátis para o site não expirar e trocar o nome do link
+
+Opção B · Vercel
+  1. Crie uma conta em vercel.com
+  2. Clique em "Add New" > "Project" e envie a pasta
+
+Opção C · Hospedagem própria (Hostinger, HostGator, etc.)
+  1. Abra o Gerenciador de Arquivos da hospedagem
+  2. Envie todo o conteúdo da pasta para "public_html"
+
+Domínio próprio (ex.: natalmagico.com.br): registre no registro.br e
+aponte para a hospedagem escolhida. Cada uma tem um passo a passo próprio.
+
+
+3. DEPOIS DE SUBIR, CONFIRA NO CELULAR
+--------------------------------------
+- Os botões "Garantir" abrem o carrinho e o "Ir para o pagamento" leva à Hotmart
+- Marcar o Kit de Janeiro muda o total para R$ 19,80
+- O vídeo toca
+- Se colocou o Pixel: instale a extensão "Meta Pixel Helper" no Chrome do
+  computador e veja se aparecem os eventos PageView e AddToCart
+
+Importante: configure o Pixel também DENTRO da Hotmart (nas configurações do
+produto). É lá que acontece a compra, então é a Hotmart que avisa o Meta
+quando alguém compra (evento Purchase).
+
+
+4. O QUE A PÁGINA PROMETE (deixe a Hotmart igual)
+-------------------------------------------------
+- Garantia de 7 dias      -> configure 7 dias de garantia no produto da Hotmart
+- Entrega imediata        -> o PDF precisa estar cadastrado como arquivo de entrega
+- Pix, cartão ou boleto   -> deixe esses meios de pagamento ativos
