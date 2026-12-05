@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Página de colorir de Natal grátis · Natal Mágico</title>
+<meta name="description" content="Baixe grátis uma página de colorir de Natal para imprimir em casa. Sem cadastro.">
+<meta property="og:title" content="Página de colorir de Natal grátis">
+<meta property="og:description" content="Baixe e imprima agora. Sem cadastro.">
+<meta property="og:image" content="preview.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F1E7;color:#13201A;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.w{max-width:520px;margin:0 auto;padding:28px 20px 48px;text-align:center}
+.tag{display:inline-block;background:#0E2A20;color:#FFCE5E;font-weight:800;font-size:13px;letter-spacing:.08em;padding:8px 14px;border-radius:999px}
+h1{font-family:'Bricolage Grotesque',sans-serif;font-size:34px;line-height:1.08;margin:16px 0 10px}
+p{font-size:17px;line-height:1.5;color:#3d4a43;margin:0 0 18px}
+.prev{background:#fff;border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.14);padding:10px;margin:8px auto 22px;max-width:360px}
+.prev img{width:100%;display:block;border-radius:6px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:60px;border-radius:999px;font-weight:800;font-size:18px;text-decoration:none}
+.dl{background:#E2342D;color:#fff}
+.kit{margin-top:34px;background:#0E2A20;color:#FAF4E4;border-radius:22px;padding:26px 20px}
+.kit h2{font-family:'Bricolage Grotesque',sans-serif;font-size:26px;margin:0 0 8px;color:#FFCE5E}
+.kit p{color:#d6e4dc}
+.buy{background:#FFCE5E;color:#0E2A20}
+small{display:block;margin-top:22px;color:#7a857f;font-size:13px}
+</style>
+</head>
+<body>
+<div class="w">
+  <span class="tag">PRESENTE DE NATAL</span>
+  <h1>Página de colorir de Natal grátis</h1>
+  <p>Baixe, imprima em folha A4 e entregue para as crianças. Sem cadastro, sem e-mail.</p>
+  <div class="prev"><img src="preview.jpg" alt="Prévia da página de colorir de Natal"></div>
+  <a class="btn dl" id="dl" href="pagina-gratis-natal-magico.pdf" download>Baixar a página grátis (PDF)</a>
+  <div class="kit">
+    <h2>Gostou? Tem mais 54.</h2>
+    <p>O Natal Mágico tem 55 páginas para imprimir: 15 desenhos para colorir, labirinto, caça-palavras, cartinha para o Papai Noel, enfeites para recortar e certificados. Mais 3 bônus.</p>
+    <a class="btn buy" id="buy" href="https://pay.hotmart.com/G108800189G">Quero o kit completo por R$ 9,90</a>
+  </div>
+  <small>Natal Mágico · Kits Mágicos · @natalmagico_book<br>Uso pessoal e em sala de aula. Não é permitido revender o arquivo.</small>
+</div>
+<script>
+(function(){
+  var PIXEL = "1213081114623504";
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', PIXEL); fbq('track', 'PageView');
+  document.getElementById('dl').addEventListener('click', function(){ fbq('track', 'Lead'); });
+  var b = document.getElementById('buy');
+  var q = location.search ? location.search.slice(1) : '';
+  if (q) b.href += (b.href.indexOf('?') > -1 ? '&' : '?') + q;
+  b.addEventListener('click', function(){ fbq('track', 'InitiateCheckout', {value: 9.90, currency: 'BRL'}); });
+})();
+</script>
+</body>
+</html>
